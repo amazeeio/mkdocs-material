@@ -1,4 +1,4 @@
-FROM docker.io/squidfunk/mkdocs-material:9.8.2
+FROM docker.io/squidfunk/mkdocs-material:9.8.3
 
 COPY requirements.txt .
 
